@@ -4,22 +4,22 @@
 
 @theme {
   --color-sv-black: #0F120F;
-  --color-sv-red: #9A6B6B;
-  --color-sv-green: #90976B;
+  --color-sv-red: #A07868;
+  --color-sv-green: #7F8660;
   --color-sv-yellow: #A09360;
-  --color-sv-blue: #8A8493;
-  --color-sv-magenta: #876f7f;
-  --color-sv-cyan: #7C9173;
+  --color-sv-blue: #929087;
+  --color-sv-magenta: #927D8F;
+  --color-sv-cyan: #9D8B73;
   --color-sv-white: #A8AFA6;
 
-  --color-sv-bright-black: #262F26;
-  --color-sv-bright-red: #B08585;
-  --color-sv-bright-green: #959878;
+  --color-sv-bright-black: #6F7B6F;
+  --color-sv-bright-red: #B88E7B;
+  --color-sv-bright-green: #838A6B;
   --color-sv-bright-yellow: #BCAE76;
-  --color-sv-bright-blue: #A39DAC;
-  --color-sv-bright-magenta: #947e8d;
-  --color-sv-bright-cyan: #94A58A;
-  --color-sv-bright-white: #c3cdc0;
+  --color-sv-bright-blue: #ADAAA0;
+  --color-sv-bright-magenta: #998498;
+  --color-sv-bright-cyan: #B8A388;
+  --color-sv-bright-white: #C3CDC0;
 
   --color-sv-surface: #181D1A;
   --color-sv-overlay: #1D231F;
